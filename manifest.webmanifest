@@ -1,0 +1,17 @@
+{
+  "name": "Ceramic Log",
+  "short_name": "Ceramic Log",
+  "description": "陶芸作品の制作記録（画像・材料・釉薬・焼成条件・収縮率）を一元管理",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#EDE7DC",
+  "theme_color": "#5B7F6B",
+  "lang": "ja",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
